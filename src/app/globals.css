@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
+
+@theme {
+    /* -- Custom Design System: Dark Slate & Data Blue -- */
+    --color-background: #0f172a;
+    /* Slate 900 */
+    --color-surface: #1e293b;
+    /* Slate 800 */
+    --color-primary: #38bdf8;
+    /* Sky 400 */
+    --color-secondary: #94a3b8;
+    /* Slate 400 */
+    --color-accent: #0ea5e9;
+    /* Sky 500 */
+
+    /* -- Tremor Color Mapping for v4 -- */
+    /* Brand (Primary) */
+    --color-tremor-brand-faint: #eff6ff;
+    --color-tremor-brand-muted: #bfdbfe;
+    --color-tremor-brand-subtle: #60a5fa;
+    --color-tremor-brand: #38bdf8;
+    --color-tremor-brand-emphasis: #1d4ed8;
+    --color-tremor-brand-inverted: #ffffff;
+
+    /* Backgrounds */
+    --color-tremor-background-muted: #131A2B;
+    --color-tremor-background-subtle: #1f2937;
+    --color-tremor-background: #111827;
+    --color-tremor-background-emphasis: #374151;
+
+    /* Borders & Rings */
+    --color-tremor-border: #1f2937;
+    --color-tremor-ring: #1f2937;
+
+    /* Content (Text) */
+    --color-tremor-content-subtle: #4b5563;
+    --color-tremor-content: #6b7280;
+    --color-tremor-content-emphasis: #e5e7eb;
+    --color-tremor-content-strong: #f9fafb;
+    --color-tremor-content-inverted: #000000;
+
+    /* Font Family Overrides */
+    --font-sans: var(--font-kumbh), ui-sans-serif, system-ui, sans-serif;
+    --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+    /* Use the variables defined above */
+    background-color: var(--color-background);
+    color: var(--color-secondary);
+    font-family: var(--font-sans);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    line-height: inherit;
+    scroll-behavior: smooth;
+    font-family: var(--font-kumbh);
+}
+
+/* Optional: Custom scrollbar for a "dashboard" feel */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-surface);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary);
 }

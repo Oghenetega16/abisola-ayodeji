@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📊 Advanced Data Analyst Portfolio
 
-## Getting Started
+A sophisticated, full-stack portfolio website designed for Data Analysts and Engineers. Built to demonstrate technical prowess not just in data, but in modern web engineering.
 
-First, run the development server:
+![Project Preview](https://via.placeholder.com/1200x600/0f172a/38bdf8?text=Data+Analyst+Portfolio+Preview)
+
+## ⚡ Key Features
+
+* **Interactive Data Visualizations:** Replaces static screenshots with live, interactive charts using [Tremor](https://www.tremor.so/) and Recharts.
+* **Command Palette (`Cmd + K`):** A fully accessible, keyboard-first navigation experience powered by `cmdk`.
+* **Dynamic Project Case Studies:** Dedicated pages for each project featuring architectural diagrams and syntax-highlighted code snippets.
+* **GitHub Activity Calendar:** Automated visualization of your coding consistency.
+* **Interactive Timeline:** A vertical, animated career history component.
+* **Performance First:** Built on Next.js 14+ (App Router) with Framer Motion for buttery smooth 60fps animations.
+* **Modern Styling:** Utilizes **Tailwind CSS v4** with a custom "Dark Slate & Data Blue" design system.
+
+## 🛠 Tech Stack
+
+* **Framework:** [Next.js 14](https://nextjs.org/) (App Router, TypeScript)
+* **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+* **Animation:** [Framer Motion](https://www.framer.com/motion/)
+* **Charts:** [Tremor](https://www.tremor.so/)
+* **Icons:** [Lucide React](https://lucide.dev/)
+* **Utilities:** `cmdk`, `clsx`, `tailwind-merge`, `react-syntax-highlighter`
+
+## 🚀 Getting Started
+
+1.  **Clone the repository**
+    ```bash
+    git clone [https://github.com/yourusername/data-portfolio.git](https://github.com/yourusername/data-portfolio.git)
+    cd data-portfolio
+    ```
+
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Open locally**
+    Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+├── app/                  # Next.js App Router pages
+│   ├── globals.css       # Tailwind v4 theme & global styles
+│   ├── layout.tsx        # Root layout (Fonts, Meta tags)
+│   └── page.tsx          # Main landing page
+├── components/           # React Components
+│   ├── CommandMenu.tsx   # Cmd+K Logic
+│   ├── GitHubActivity.tsx  # Contributions Graph
+│   ├── Hero.tsx
+│   ├── LiveMetric.tsx
+│   ├── Navbar.tsx
+│   ├── Projects.tsx
+│   ├── Skills.tsx
+│   ├── Testimonials.tsx
+│   └── Timeline.tsx
+├── lib/
+|   ├── data.ts
+│   └── utils.ts         # Single source of truth for content
+└── public/              # Static assets
